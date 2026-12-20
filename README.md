@@ -81,4 +81,3 @@ Analytics pipeline for cleaning, querying, and visualizing Nifty 100 market data
 
 ---
 
-Hiring for AI/ML, backend, or full-stack engineering roles? Reach out at [mulugumanishkumar2006@gmail.com](mailto:mulugumanishkumar2006@gmail.com).
